@@ -1,0 +1,60 @@
+{
+  "name": "ecp-skillman-marketplace-test",
+  "interface": {
+    "displayName": "ecp-skillman-marketplace-test"
+  },
+  "plugins": [
+    {
+      "name": "experimental",
+      "description": "Skills: brandkit, design-taste-frontend, full-output-enforcement, game-ui-design, gpt-taste, high-end-visual-design, image-to-code, imagegen-frontend-mobile, imagegen-frontend-web, industrial-brutalist-ui, knowledge-base, minimalist-ui, redesign-existing-projects, stitch-design-taste, test-freshness",
+      "source": {
+        "source": "local",
+        "path": "./plugins/experimental"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "frontend",
+      "description": "Skills: color-architect, favicon-generator, minimalist-web-design, og-image-creator, seo-optimizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/frontend"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "chat-skills",
+      "description": "Web/Chat Skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chat-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "code-agent-skills",
+      "description": "Coding Agent Skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/code-agent-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chat-skills",
+  "version": "0.1.16",
+  "description": "Web/Chat Skills",
+  "author": {
+    "name": "Ari Ayvazyan"
+  },
+  "skills": "./skills/"
+}

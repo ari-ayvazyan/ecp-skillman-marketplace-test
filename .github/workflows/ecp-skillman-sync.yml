@@ -1,0 +1,19 @@
+# Managed by ecp-skillman. Changes to this file are overwritten.
+name: ecp-skillman sync
+on:
+  push:
+    branches: [main]
+permissions:
+  id-token: write
+  contents: read
+concurrency: ecp-skillman-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync pushed skills
+        run: |
+          token=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://ecp-skillman.itdo.at" | jq -r .value)
+          code=$(curl -sS -o result.json -w '%{http_code}' -X POST -H "Authorization: Bearer $token" "https://ecp-skillman.itdo.at/api/sync/github")
+          cat result.json
+          test "$code" = 200

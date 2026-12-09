@@ -1,0 +1,9 @@
+{
+  "name": "code-agent-skills",
+  "version": "0.1.16",
+  "description": "Coding Agent Skills",
+  "author": {
+    "name": "Ari Ayvazyan"
+  },
+  "skills": "./skills/"
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ecp-skillman-marketplace-test",
+  "owner": {
+    "name": "Ari Ayvazyan"
+  },
+  "metadata": {
+    "description": "Curated Claude Code skills, managed with ecp-skillman"
+  },
+  "plugins": [
+    {
+      "name": "experimental",
+      "source": "./plugins/experimental",
+      "description": "Skills: brandkit, design-taste-frontend, full-output-enforcement, game-ui-design, gpt-taste, high-end-visual-design, image-to-code, imagegen-frontend-mobile, imagegen-frontend-web, industrial-brutalist-ui, knowledge-base, minimalist-ui, redesign-existing-projects, stitch-design-taste, test-freshness",
+      "version": "0.1.6"
+    },
+    {
+      "name": "frontend",
+      "source": "./plugins/frontend",
+      "description": "Skills: color-architect, favicon-generator, minimalist-web-design, og-image-creator, seo-optimizer",
+      "version": "0.1.5"
+    },
+    {
+      "name": "chat-skills",
+      "source": "./plugins/chat-skills",
+      "description": "Web/Chat Skills",
+      "version": "0.1.16"
+    },
+    {
+      "name": "code-agent-skills",
+      "source": "./plugins/code-agent-skills",
+      "description": "Coding Agent Skills",
+      "version": "0.1.16"
+    }
+  ]
+}
