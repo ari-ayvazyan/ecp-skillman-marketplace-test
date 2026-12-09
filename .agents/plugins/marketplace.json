@@ -19,7 +19,7 @@
     },
     {
       "name": "frontend",
-      "description": "Skills: color-architect, favicon-generator, minimalist-web-design, og-image-creator, seo-optimizer",
+      "description": "Skills: color-architect, favicon-generator, git-sync-demo, minimalist-web-design, og-image-creator, seo-optimizer",
       "source": {
         "source": "local",
         "path": "./plugins/frontend"

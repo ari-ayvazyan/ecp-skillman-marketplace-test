@@ -112,13 +112,17 @@ _No description._
 | [redesign-existing-projects](plugins/experimental/skills/redesign-existing-projects) | 🤖👤 | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS. | [Source](https://github.com/Leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/redesign-skill) | [License](https://github.com/Leonxlnx/taste-skill/blob/e988add20dab0fa97d7a76781c48961c8184288e/LICENSE) |
 | [stitch-design-taste](plugins/experimental/skills/stitch-design-taste) | 🤖👤 | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance. | [Source](https://github.com/Leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/stitch-skill) | [License](https://github.com/Leonxlnx/taste-skill/blob/e988add20dab0fa97d7a76781c48961c8184288e/LICENSE) |
 
-### frontend · v0.1.6
+### frontend · v0.1.7
 
 _No description._
 
 ```
 /plugin install frontend@ecp-skillman-marketplace-test
 ```
+
+| Skill | Use | What it does | Source | License |
+|---|---|---|---|---|
+| [git-sync-demo](plugins/frontend/skills/git-sync-demo) | 🤖👤 | Demo skill uploaded by a git push to test ecp-skillman git sync. Use when asked to say hello from git sync. | - | - |
 
 **web**
 

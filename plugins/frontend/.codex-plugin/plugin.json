@@ -1,7 +1,7 @@
 {
   "name": "frontend",
-  "version": "0.1.6",
-  "description": "Skills: color-architect, favicon-generator, minimalist-web-design, og-image-creator, seo-optimizer",
+  "version": "0.1.7",
+  "description": "Skills: color-architect, favicon-generator, git-sync-demo, minimalist-web-design, og-image-creator, seo-optimizer",
   "author": {
     "name": "Ari Ayvazyan"
   },
