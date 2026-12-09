@@ -598,3 +598,5 @@ The difference between amateur and professional is:
 4. **Tested in context** vs. only viewed at full size
 
 Use the tools to handle the technical complexity. Focus your energy on choosing the right personality, colors, and content for the specific app.
+
+<!-- git sync test 1: edited in git -->
